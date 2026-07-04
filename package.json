@@ -2,7 +2,7 @@
   "name": "react_full_stack_axios",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://github.com/Stuti18-Lohani/react_full_stack_axios",
+  "homepage": "https://stuti18-lohani.github.io/react_full_stack_axios/",
   "type": "module",
   "scripts": {
     "dev": "vite",
